@@ -1,0 +1,114 @@
+[
+  {
+    "document": "Stationary manuscript",
+    "watermarked_pdf_sha256": "85094a4f7160b269ff265fa7041f7e459856f17d962e5e7ecb7d9a4d807e13ea",
+    "issued_jst": "2026-12-13T22:51:05+09:00",
+    "initial_ots": "initial/2026-12-13-225105.ots",
+    "initial_ots_sha256": "574ce56558e1b7c98dea1801f8021bb86ae28c597e5f5ed2f4354f2f133ab1cc",
+    "anchored_ots": "2026-12-13-225105.ots",
+    "anchored_ots_sha256": "0a1fc11b4e296f8ad0775e1c9224f43a268bb1b460cedbd590e1f35d6e27fd6e",
+    "bitcoin": {
+      "height": 979987,
+      "block_hash": "00000000000000000001dc0f8ec36b63126d76fc463c6732149cbe99e0441876",
+      "header_hex": "00a051377c3c14270fc8909f0fa2672110e1b12849f429fc1b8001000000000000000000c63aeb88abd01c6832e90ab0e303844497a6ab54cb65411005954ed069e83de33da81e6b091702174ac0de4d",
+      "merkle_root": "e33de869d04e9505104165cb54aba697448403e3b00ae932681cd0ab88eb3ac6",
+      "block_time_utc": "2026-12-13T14:14:21+00:00"
+    }
+  },
+  {
+    "document": "Related note on time-dependent driving",
+    "watermarked_pdf_sha256": "7a87225ca6c94b34e1daad165f7688e63ed8873c259a8a3e2357cb4af55dac0f",
+    "issued_jst": "2026-12-13T23:33:21+09:00",
+    "initial_ots": "initial/2026-12-13-233321.ots",
+    "initial_ots_sha256": "09748c7dcd7eccbb30ce9eeb46d0c3f73be5bf2189b1445d382864a4fc3b79b6",
+    "anchored_ots": "2026-12-13-233321.ots",
+    "anchored_ots_sha256": "63c8dc5c9a8393219f6407fe93b48d9b0d9dee06ffae5ae2b57d03d4da57797c",
+    "bitcoin": {
+      "height": 979990,
+      "block_hash": "000000000000000000011c39dea31e9ffae0a3f775d9ab1a9697781ba2429759",
+      "header_hex": "0000142d95e7c2faf669341d56311e6c507980ec2618113fca7b00000000000000000000407c6429e502eee608d25826c19657453cedf6ef0ee3f33b849280553abbfbe532ae1e6b091702178206a88c",
+      "merkle_root": "e5fbbb3a558092843bf3e30eeff6ed3c455796c12658d208e6ee02e529647c40",
+      "block_time_utc": "2026-12-13T14:39:46+00:00"
+    }
+  },
+  {
+    "document": "Letter v2",
+    "watermarked_pdf_sha256": "524e048ee99f1b7bb151039e1b3676952adc91875227c35697bc37991605984d",
+    "issued_jst": "2026-12-14T01:46:26+09:00",
+    "initial_ots": "initial/2026-12-14-014626.ots",
+    "initial_ots_sha256": "56899c266e146337aec125a259ef8dc99ff8edec07bed9a127e685b36fefa15f",
+    "anchored_ots": "2026-12-14-014626.ots",
+    "anchored_ots_sha256": "4061bcc24fc0b8f7ee95bb74eb211743c5804ac7498c7581518a27974b3f268e",
+    "bitcoin": {
+      "height": 980004,
+      "block_hash": "000000000000000000013d855833decf30c85cb386567f790115683e829ebd9f",
+      "header_hex": "00606531cf97f4f8cbada3bfa4152c0b3f69de139287632bfebb010000000000000000001f52c31f5ac27ed4b817628628418da27652db6efa451e94b16d17379f4d3b912adb1e6b0917021716bd7622",
+      "merkle_root": "913b4d9f37176db1941e45fa6edb5276a28d4128866217b8d47ec25a1fc3521f",
+      "block_time_utc": "2026-12-13T17:51:38+00:00"
+    }
+  },
+  {
+    "document": "Letter v2",
+    "watermarked_pdf_sha256": "432792da49b2bfd70137932195e81628dd856e8088894b757f82de8f65a7ad38",
+    "issued_jst": "2026-12-14T02:23:26+09:00",
+    "initial_ots": "initial/2026-12-14-022326.ots",
+    "initial_ots_sha256": "4c65ddfa81fb49faf7989b1667caaaacbc87c303be0919b4cf4cd3a3a3c5b615",
+    "anchored_ots": "2026-12-14-022326.ots",
+    "anchored_ots_sha256": "7f91293711aa43e21739a3860fb7048145b9b42172c20b6143c4238c9a5b4813",
+    "bitcoin": {
+      "height": 980004,
+      "block_hash": "000000000000000000013d855833decf30c85cb386567f790115683e829ebd9f",
+      "header_hex": "00606531cf97f4f8cbada3bfa4152c0b3f69de139287632bfebb010000000000000000001f52c31f5ac27ed4b817628628418da27652db6efa451e94b16d17379f4d3b912adb1e6b0917021716bd7622",
+      "merkle_root": "913b4d9f37176db1941e45fa6edb5276a28d4128866217b8d47ec25a1fc3521f",
+      "block_time_utc": "2026-12-13T17:51:38+00:00"
+    }
+  },
+  {
+    "document": "Letter v2",
+    "watermarked_pdf_sha256": "fe06276909d9dc817ccd5e2969ce98adec21b0f922ded1b2459b820f4324b4eb",
+    "issued_jst": "2026-12-14T15:28:37+09:00",
+    "initial_ots": "initial/2026-12-14-152837.ots",
+    "initial_ots_sha256": "52ca4b6bd8a743f00c1ff09cabc394cc194483f8959e84627306ff989c3f693d",
+    "anchored_ots": "2026-12-14-152837.ots",
+    "anchored_ots_sha256": "85c0275834c67ca230bce9b76be1033ff654ee7ffb2a558e1dca9e034c0eb0e1",
+    "bitcoin": {
+      "height": 980098,
+      "block_hash": "00000000000000000001fd07bfcc73aaada33bedede0f1d9a8657222c8836b5a",
+      "header_hex": "00e06f2d6d1ed87248b196631bb919d2708eecb8a18600c1a6dc010000000000000000004ed11c9e13bae98977947614f26f7e44be64a7c68fb0d20093ee4d34671874c02f931f6b09170217327abfbd",
+      "merkle_root": "c0741867344dee9300d2b08fc6a764be447e6ff21476947789e9ba139e1cd14e",
+      "block_time_utc": "2026-12-14T06:56:47+00:00"
+    }
+  },
+  {
+    "document": "Letter v2.1",
+    "watermarked_pdf_sha256": "ac9ec48ae263e8d84d3d925cefdb863b1468843c12a766cc41c284b8f1607cc5",
+    "issued_jst": "2026-12-14T17:48:18+09:00",
+    "initial_ots": "initial/2026-12-14-174818.ots",
+    "initial_ots_sha256": "44b01ed2774569d0f1290eea7d6d50a5b63bd6c3b4130f6ac53eec7347a03fd3",
+    "anchored_ots": "2026-12-14-174818.ots",
+    "anchored_ots_sha256": "3cacf6a82ab2e10750d61d7deffa1d6305856aff7c62d145a0ef3b5cceb5cf40",
+    "bitcoin": {
+      "height": 980110,
+      "block_hash": "00000000000000000000f0fa75254333efdfe053d40b13e6ebfd148c1b942180",
+      "header_hex": "006057351fb18ce230e971bf428d014730d02f8caccdc119facc000000000000000000001fe57e8ed3a87f4dac10a4d917c912586916a21868427afeffd9aec8bb0ea38edcb11f6b09170217c059b36b",
+      "merkle_root": "8ea30ebbc8aed9fffe7a426818a216695812c917d9a410ac4d7fa8d38e7ee51f",
+      "block_time_utc": "2026-12-14T09:07:40+00:00"
+    }
+  },
+  {
+    "document": "Letter v2.2",
+    "watermarked_pdf_sha256": "a9448b7981f44b5c75baed9422372a41e35b0dc11a87644b39e4c43eff45e50a",
+    "issued_jst": "2026-12-14T20:37:07+09:00",
+    "initial_ots": "initial/2026-12-14-203707.ots",
+    "initial_ots_sha256": "cdf2059e0a2e5764279bc16bbca3df594838c681538cb33268debff0dd3d8955",
+    "anchored_ots": "2026-12-14-203707.ots",
+    "anchored_ots_sha256": "bfcf2557c470396064894c5b7237f760d9eb168f41e77cc1efeb8f5c3d67b9f6",
+    "bitcoin": {
+      "height": 980126,
+      "block_hash": "0000000000000000000071a19bd15faf4ba0b177486b1c8e64eac3dee96d39b3",
+      "header_hex": "000000208610ee6407e45ed6876077cb890c0dcc7896077b2d3d000000000000000000003eab5d716df667fd4181729a79cf7969c26bec13bdf9329bfbb3e16a3eb9c6a439d81f6b0917021785d59a18",
+      "merkle_root": "a4c6b93e6ae1b3fb9b32f9bd13ec6bc26979cf799a728141fd67f66d715dab3e",
+      "block_time_utc": "2026-12-14T11:51:21+00:00"
+    }
+  }
+]
