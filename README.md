@@ -1,5 +1,19 @@
 # 公开的半成品稿件
 
+## Fourier Thermodynamic Uncertainty Relations
+
+Ruicheng Bao · [Working manuscript v2.2 (PDF)](papers/fourier-tur/fourier-thermodynamic-uncertainty-relations-v2.2.pdf) · December 15, 2026 · [Guide to Figs. 1–3](papers/fourier-tur/README.md) · [OpenTimestamps receipt](papers/fourier-tur/fourier-thermodynamic-uncertainty-relations-v2.2.pdf.ots)
+
+Can a current reveal dissipation even when its distribution is symmetric? The first Fourier thermodynamic uncertainty relation (TUR) uses the sine and cosine averages that make up the Fourier transform of the current distribution at one observation time. The second also uses how these averages change with the observation time. At low Fourier frequency, their sine branches recover the conventional steady-state TUR and the TUR for time-dependent driving, respectively.
+
+The results reveal a hierarchy of three ways a current can hide dissipation in Markov jump processes.
+
+1. **Zero mean.** Even at zero mean, any asymmetry under current reversal gives a nonzero sine average at some frequency.
+2. **Symmetric distribution.** A negative cosine average can reveal dissipation even when the entire observed position record is statistically reversible.
+3. **Separate equilibrium fits.** At lower spatial resolution, an equilibrium model can reproduce the distribution at either of two observation times. No single equilibrium model fits both. Comparing the two distributions gives a positive lower bound on dissipation.
+
+A revised version of this manuscript will be posted on arXiv soon. A companion paper in preparation treats more general settings, including Langevin dynamics.
+
 ## A sharp higher-moment extension of the MFPT log-response bound
 
 | PDF | OpenTimestamps evidence |
