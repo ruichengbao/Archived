@@ -1,5 +1,3 @@
-# 公开的半成品稿件
+# Archived files
 
-稿件按首次公开日期归档。各版本的 PDF 和时间戳凭证见相应日期的目录。
-
-文件校验值见根目录或稿件目录中的 `SHA256SUMS`。
+[Checksums](SHA256SUMS)
