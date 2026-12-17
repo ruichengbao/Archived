@@ -8,6 +8,6 @@ Ruicheng Bao · First posted December 8, 2026
 | 2026-12-08 · First posting | [PDF](initial/main.pdf) | [PDF](initial/supplement.pdf) |
 | 2026-11-22 · Archive | [PDF](archived-main.pdf) | [PDF](archived-supplement.pdf) |
 
-2026-11-22 manuscript · [Initial receipt](../../timestamps/initial/2026-12-08/archived-main.pdf.ots) · [Bitcoin proof](archived-main.pdf.ots) · [Block record](../../timestamps/2026-12-08/record.json)
+2026-11-22 manuscript · [Initial receipt](../records/initial/2026-12-08/archived-main.pdf.ots) · [Bitcoin proof](archived-main.pdf.ots) · [Block record](../records/2026-12-08/record.json)
 
 [SHA-256 checksums](SHA256SUMS)

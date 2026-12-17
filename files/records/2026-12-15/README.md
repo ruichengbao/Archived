@@ -1,6 +1,6 @@
 # 2026-12-15 · OpenTimestamps
 
-[Public PDF](../../files2/2026-12-15/main.pdf) · [Receipt](../../files2/2026-12-15/initial/main.pdf.ots)
+[Public PDF](../../2026-12-15/main.pdf) · [Receipt](../../2026-12-15/initial/main.pdf.ots)
 
 Each proof below covers an earlier file identified by its [SHA-256 digest](record.json). All times are in JST (UTC+9).
 
