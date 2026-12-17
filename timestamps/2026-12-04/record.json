@@ -16,18 +16,18 @@
   },
   "anchored_documents": [
     {
-      "pdf": "papers/2026-12-04/archived-main.pdf",
+      "pdf": "files2/2026-12-04/archived-main.pdf",
       "pdf_sha256": "a34062ebc3fca85bd01074196392f93fcac7bcc710f5642b9e4a4d412adf3e5f",
       "initial_ots": "timestamps/initial/2026-12-04/archived-main.pdf.ots",
       "initial_ots_sha256": "6b562eada1f5803b9fd786c291f4c68f2c67dcc1546155fbf3986614af36a7c7",
-      "anchored_ots": "papers/2026-12-04/archived-main.pdf.ots",
+      "anchored_ots": "files2/2026-12-04/archived-main.pdf.ots",
       "anchored_ots_sha256": "060b87a275f36e362ff1fbbf4d8489b73941189738671f8b593ae2745c6c6c9a"
     }
   ],
   "other_edition": {
-    "pdf": "papers/2026-12-04/main.pdf",
+    "pdf": "files2/2026-12-04/main.pdf",
     "pdf_sha256": "99edad894636961aa9467be450c5b8e266212adb101fc1ae630736895b55cb26",
-    "initial_ots": "papers/2026-12-04/main.pdf.ots",
+    "initial_ots": "files2/2026-12-04/main.pdf.ots",
     "initial_ots_sha256": "605974796d28fb6d8981a0d37de4878f9518238f51050232fe440ac50d540474"
   }
 }

@@ -16,24 +16,24 @@
   },
   "anchored_documents": [
     {
-      "pdf": "papers/2026-12-01/main.pdf",
+      "pdf": "files2/2026-12-01/main.pdf",
       "pdf_sha256": "62f63a240091223f59b2a5db23f4bec8546b188a28a4205d7cc34aa32af4ae93",
       "initial_ots": "timestamps/initial/2026-12-01/main.pdf.ots",
       "initial_ots_sha256": "595a61a4e55e7e3a03add43a14317799e269b936529ec195c5c6a3e118f92973",
-      "anchored_ots": "papers/2026-12-01/main.pdf.ots",
+      "anchored_ots": "files2/2026-12-01/main.pdf.ots",
       "anchored_ots_sha256": "06d3b2e4b7ec151c57088f18472da003dfb6d85ffc243c3cfea67219988a9f88"
     },
     {
-      "pdf": "papers/2026-12-01/note.pdf",
+      "pdf": "files2/2026-12-01/note.pdf",
       "pdf_sha256": "dd6f234c2845a0b73d2547ef8dbe71c453bd925bc8ccc4b7780dc3943f539b57",
       "initial_ots": "timestamps/initial/2026-12-01/note.pdf.ots",
       "initial_ots_sha256": "a171941452d6564d5c9a26a543c966b4567064e431b5c18f086b550912276cf6",
-      "anchored_ots": "papers/2026-12-01/note.pdf.ots",
+      "anchored_ots": "files2/2026-12-01/note.pdf.ots",
       "anchored_ots_sha256": "88f6d0e7e590a8259df9def933360ad5d28918f9c463fc0aa43608dd0aff6793"
     }
   ],
   "supplemental_material": {
-    "pdf": "papers/2026-12-01/supplement.pdf",
+    "pdf": "files2/2026-12-01/supplement.pdf",
     "sha256": "52ebf4e7bde1c21f0615fec220bc2d2b5a231e852734c7dc90445d3efa7d2d1b",
     "timestamp_status": "SHA-256 recorded in archive snapshot; no separate historical OTS receipt."
   }
