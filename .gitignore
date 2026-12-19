@@ -1,0 +1,9 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+/preview/
+/results/
+/revised_figures/
+/fig5_trap_mean_results/

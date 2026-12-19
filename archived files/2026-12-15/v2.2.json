@@ -1,10 +1,10 @@
 {
   "version": "v2.2",
-  "pdf": "files/2026-12-15/main.pdf",
+  "pdf": "archived files/2026-12-15/main.pdf",
   "pdf_sha256": "8a411c4209daaec798a0166390be51366f3bea21352dea161ddaa93499a8a588",
-  "initial_ots": "files/2026-12-15/initial/main.pdf.ots",
+  "initial_ots": "archived files/2026-12-15/initial/main.pdf.ots",
   "initial_ots_sha256": "b37bb7a9334dc5d774c2bd3c0eac651ed59a04b0a343a4f3584417e8ca8b2e84",
-  "anchored_ots": "files/2026-12-15/main.pdf.ots",
+  "anchored_ots": "archived files/2026-12-15/main.pdf.ots",
   "anchored_ots_sha256": "27107f26b15cedf624157e2a36b26194f7317db163e66f2b5e4df34939794c4e",
   "bitcoin": {
     "height": 980275,

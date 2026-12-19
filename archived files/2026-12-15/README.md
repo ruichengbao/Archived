@@ -2,6 +2,7 @@
 
 Ruicheng Bao
 
+- v2.7 · December 19, 2026 · [PDF](main_v2.7.pdf) · [OpenTimestamps receipt](main_v2.7.pdf.ots)
 - v2.6 · [PDF](main_v2.6.pdf) · [OpenTimestamps receipt](main_v2.6.pdf.ots)
 - v2.5 · [PDF](main_v2.5.pdf) · [OpenTimestamps receipt](main_v2.5.pdf.ots)
 - v2.4 · [PDF](main_v2.4.pdf) · [OpenTimestamps receipt](main_v2.4.pdf.ots)
